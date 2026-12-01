@@ -73,6 +73,8 @@ void yyerror(const char *msg) {
 ```
 # OUTPUT
 
+<img width="1482" height="662" alt="Screenshot 2026-12-01 210444" src="https://github.com/user-attachments/assets/cf95d435-2774-4c5b-889c-28d3b507264c" />
+
 
 
 # RESULT
